@@ -8,6 +8,12 @@
     "dev": "nodemon server.js"
   },
   "author": "",
+  "contributors": [
+    { "name": "Pooja Chougala" },
+    { "name": "Roopa Gasti" },
+    { "name": "Vandana Janoji" },
+    { "name": "Yogita" }
+  ],
   "license": "MIT",
   "dependencies": {
     "body-parser": "^1.20.2",

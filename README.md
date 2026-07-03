@@ -29,3 +29,12 @@ API endpoints
 - `DELETE /api/transactions/:id` - delete
 
 Postman collection: `postman_collection.json` (import into Postman)
+
+## Contributors
+
+- Pooja Chougala
+- Roopa Gasti
+- Vandana Janoji
+
+- Yogita
+
