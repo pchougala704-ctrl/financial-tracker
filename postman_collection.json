@@ -1,0 +1,57 @@
+{
+  "info": {
+    "name": "Financial Tracker API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "financial-tracker-collection"
+  },
+  "item": [
+    {
+      "name": "List Transactions",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/transactions", "host": ["{{baseUrl}}"], "path": ["api","transactions"] }
+      }
+    },
+    {
+      "name": "Get Transaction",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/transactions/:id", "host": ["{{baseUrl}}"], "path": ["api","transactions",":id"] }
+      }
+    },
+    {
+      "name": "Create Transaction",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"description\": \"Coffee\",\n  \"amount\": 3.5,\n  \"date\": \"2026-07-03\",\n  \"category\": \"Food\",\n  \"type\": \"expense\"\n}"
+        },
+        "url": { "raw": "{{baseUrl}}/api/transactions", "host": ["{{baseUrl}}"], "path": ["api","transactions"] }
+      }
+    },
+    {
+      "name": "Update Transaction",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"description\": \"Updated\",\n  \"amount\": 5.0,\n  \"date\": \"2026-07-03\",\n  \"category\": \"Misc\",\n  \"type\": \"expense\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/transactions/:id", "host": ["{{baseUrl}}"], "path": ["api","transactions",":id"] }
+      }
+    },
+    {
+      "name": "Delete Transaction",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/transactions/:id", "host": ["{{baseUrl}}"], "path": ["api","transactions",":id"] }
+      }
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" }
+  ]
+}
